@@ -1,12 +1,12 @@
 {
-    "version": "3.3.0",
+    "version": "3.4.0",
     "description": "An ffmpeg gui with batch processing, video downloading, and more",
     "homepage": "https://github.com/eibol/ffmpeg_batch",
     "license": "CC-BY-SA-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/eibol/ffmpeg_batch/releases/download/3.3.0/FFBatch_AV_Converter_3.3.0_64bit.exe",
-            "hash": "f721f4fc039eacfcdf288ce1603693c92cdbc8589afc6b492f27edb634fdb99d"
+            "url": "https://github.com/eibol/ffmpeg_batch/releases/download/3.4.0/FFBatch_AV_Converter_3.4.0_64bit.exe",
+            "hash": "19a892da8168171381cd03d2784daaaba9eb457e3f5c35b463599e8c94ca65e2"
         }
     },
     "innosetup": true,
