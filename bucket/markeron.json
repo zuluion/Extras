@@ -1,12 +1,12 @@
 {
-    "version": "2.52.0",
+    "version": "2.53.0",
     "description": "Lightweight open-source screen annotation tool with click-through mode.",
     "homepage": "https://markeron.cn",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ifer47/markeron/releases/download/v2.52.0/MarkerOn_2.52.0_x64-setup.exe#/dl.7z",
-            "hash": "8d863f127ce416aff3e982adeded497fe0ab93db8c737f68264c8773c6691faa"
+            "url": "https://github.com/ifer47/markeron/releases/download/v2.53.0/MarkerOn_2.53.0_x64-setup.exe#/dl.7z",
+            "hash": "bfcf9879b772d97d530c1909aaeffa3e46f59f6db079d38749f0a09dd4030134"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Force -Recurse -ErrorAction Ignore",
