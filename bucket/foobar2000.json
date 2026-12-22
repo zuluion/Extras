@@ -1,5 +1,5 @@
 {
-    "version": "2.26.4",
+    "version": "2.26.5",
     "description": "An advanced freeware audio player for the Windows platform.",
     "homepage": "https://www.foobar2000.org/",
     "license": {
@@ -11,16 +11,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.4.exe#/dl.7z",
-            "hash": "e6f18b9e6545c9737f1437856d2d5cd9d5dad09ab00eb281ff519ead83b83aa6"
+            "url": "https://www.foobar2000.org/files/foobar2000-x64_v2.26.5.exe#/dl.7z",
+            "hash": "96a88d75997dc5649e5396d14c314c2462d9df518c00334ba8b39aaaf2bd7d7d"
         },
         "32bit": {
-            "url": "https://www.foobar2000.org/files/foobar2000_v2.26.4.exe#/dl.7z",
-            "hash": "4bd71d003dfd9d480f7e88c4c8e0dda85c89f418f6b6caf87712cbfe4da03e43"
+            "url": "https://www.foobar2000.org/files/foobar2000_v2.26.5.exe#/dl.7z",
+            "hash": "510579ab8eafc35076f8aba665081fcb32d3411bb272914b6d1badb1f0b7a236"
         },
         "arm64": {
-            "url": "https://www.foobar2000.org/files/foobar2000-arm64ec_v2.26.4.exe#/dl.7z",
-            "hash": "49eb3820ee1d4562d1dee2e761a26439fbdf3836569b57292abbb7279ea2d43e"
+            "url": "https://www.foobar2000.org/files/foobar2000-arm64ec_v2.26.5.exe#/dl.7z",
+            "hash": "259936d9360147066612171be0281f6c9290a70415a332afd7f6a24e8fb71177"
         }
     },
     "installer": {
